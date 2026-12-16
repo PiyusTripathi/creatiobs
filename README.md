@@ -35,6 +35,8 @@ The Google Fonts link improves typography when internet access is available; the
 
 ## GitHub Pages deployment
 
+For the blog admin and automatic publishing, follow [BLOG-ADMIN-SETUP.md](BLOG-ADMIN-SETUP.md). Set Pages to **GitHub Actions** and use the included workflow. The steps below describe the older static deployment and do not build CMS articles.
+
 This package has `index.html` at the repository root.
 
 1. Extract the ZIP.

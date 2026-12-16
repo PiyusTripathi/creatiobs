@@ -1,0 +1,28 @@
+backend:
+  name: github
+  repo: PiyusTripathi/creatiobs
+  branch: main
+  # Replace with the deployed OAuth worker URL (no trailing slash).
+  base_url: https://REPLACE-WITH-OAUTH-WORKER.example.com
+  auth_endpoint: auth
+
+media_folder: assets/images/blog-uploads
+public_folder: /assets/images/blog-uploads
+publish_mode: simple
+collections:
+  - name: articles
+    label: Journal Articles
+    folder: content/articles
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: SEO title, name: title, widget: string, hint: "A clear title, ideally around 50–60 characters." }
+      - { label: Search description, name: description, widget: text, hint: "Summarize the article in one or two sentences." }
+      - { label: Article heading, name: heading, widget: string }
+      - { label: Category, name: category, widget: select, options: [Graphic Design, Video Editing, UI/UX, Career] }
+      - { label: Author, name: author, widget: string, default: Creatiobs Team }
+      - { label: Published date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: Updated date, name: updated, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false }
+      - { label: Featured image, name: image, widget: image, required: false }
+      - { label: Image description, name: image_alt, widget: string, required: false }
+      - { label: Article content, name: body, widget: markdown }

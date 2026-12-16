@@ -264,28 +264,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  const adminForm = document.getElementById("blogAdminForm");
-  const adminOutput = document.getElementById("blogAdminOutput");
-  adminForm?.addEventListener("submit", e => {
-    e.preventDefault();
-    const data = Object.fromEntries(new FormData(adminForm).entries());
-    const today = new Date().toISOString().slice(0, 10);
-    const article = {
-      title: data.title.trim(),
-      metaDescription: data.description.trim(),
-      h1: data.h1.trim(),
-      slug: data.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""),
-      category: data.category.trim(),
-      author: data.author.trim(),
-      featuredImageAlt: data.alt.trim(),
-      publishedDate: today,
-      updatedDate: today,
-      body: data.body.trim()
-    };
-    localStorage.setItem(`creatiobs_article_${article.slug}`, JSON.stringify(article, null, 2));
-    adminOutput.textContent = JSON.stringify(article, null, 2);
-  });
-
   // Animated mentor counters.
   const counters = document.querySelectorAll("[data-count]");
   if (counters.length && "IntersectionObserver" in window) {
