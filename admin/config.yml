@@ -2,12 +2,11 @@ backend:
   name: github
   repo: PiyusTripathi/creatiobs
   branch: main
-  # Replace with the deployed OAuth worker URL (no trailing slash).
-  base_url: https://REPLACE-WITH-OAUTH-WORKER.example.com
+  base_url: https://creatiobs-cms-auth.creatiobs.workers.dev
   auth_endpoint: auth
 
 media_folder: assets/images/blog-uploads
-public_folder: /assets/images/blog-uploads
+public_folder: /creatiobs/assets/images/blog-uploads
 publish_mode: simple
 collections:
   - name: articles

@@ -3,4 +3,4 @@ main = "worker.js"
 compatibility_date = "2026-01-01"
 
 [vars]
-CMS_ORIGIN = "https://creatiobs.com"
+CMS_ORIGIN = "https://piyustripathi.github.io"

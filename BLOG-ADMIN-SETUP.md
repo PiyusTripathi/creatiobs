@@ -1,5 +1,11 @@
 # Blog admin setup
 
+## Current test deployment
+
+The default build uses `https://piyustripathi.github.io/creatiobs`. The admin is at `https://piyustripathi.github.io/creatiobs/admin/`. The OAuth Worker must be redeployed after changing `CMS_ORIGIN` to `https://piyustripathi.github.io`. The GitHub OAuth callback is `https://creatiobs-cms-auth.creatiobs.workers.dev/callback`.
+
+The build adds noindex to the GitHub Pages test site. When moving to Hostinger, set `SITE_URL` to the production URL for the build, update the CMS public media folder and Worker origin, and deploy the generated `dist` contents. Use the production sitemap in Search Console.
+
 The website uses Decap CMS, GitHub and GitHub Pages. The admin is at `/admin/`. Login requires a GitHub account with write access to the repository. Publishing commits a Markdown article and any uploaded images to `main`. GitHub Actions builds the article HTML, Journal listing and sitemap and deploys them to Pages.
 
 ## One-time setup
