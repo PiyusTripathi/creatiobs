@@ -1,5 +1,15 @@
 /* Creatiobs Creative Academy — vanilla JavaScript */
 document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("[data-placement-carousel]").forEach(carousel => {
+    const grid = carousel.querySelector(".placement-news-grid");
+    const move = forward => {
+      if (!grid || grid.children.length < 2) return;
+      if (forward) grid.append(grid.firstElementChild);
+      else grid.prepend(grid.lastElementChild);
+    };
+    carousel.querySelector(".placement-prev")?.addEventListener("click", () => move(false));
+    carousel.querySelector(".placement-next")?.addEventListener("click", () => move(true));
+  });
   const header = document.querySelector(".site-header");
   const menuToggle = document.querySelector(".menu-toggle");
   const nav = document.querySelector(".main-nav");
