@@ -1,5 +1,28 @@
 /* Creatiobs Creative Academy — vanilla JavaScript */
 document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("[data-agency-slider]").forEach(slider => {
+    const slides = [...slider.querySelectorAll(".agency-slide")];
+    const count = slider.querySelector("[data-slide-count]");
+    const pause = slider.querySelector("[data-slide-pause]");
+    let current = 0, paused = window.matchMedia("(prefers-reduced-motion: reduce)").matches, timer;
+    const show = index => {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => { slide.hidden = i !== current; });
+      slider.querySelectorAll("[data-slide-tab]").forEach((tab, i) => tab.setAttribute("aria-pressed", String(i === current)));
+      count.textContent = String(current + 1).padStart(2, "0") + " / " + String(slides.length).padStart(2, "0");
+    };
+    const start = () => {
+      clearInterval(timer);
+      pause.textContent = paused ? "▶" : "Ⅱ";
+      pause.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow");
+      if (!paused) timer = setInterval(() => show(current + 1), 6500);
+    };
+    slider.querySelector("[data-slide-prev]").onclick = () => { show(current - 1); start(); };
+    slider.querySelector("[data-slide-next]").onclick = () => { show(current + 1); start(); };
+    pause.onclick = () => { paused = !paused; start(); };
+    slider.querySelectorAll("[data-slide-tab]").forEach(tab => { tab.onclick = () => { show(Number(tab.dataset.slideTab)); start(); }; });
+    start();
+  });
   document.querySelectorAll("[data-placement-carousel]").forEach(carousel => {
     const grid = carousel.querySelector(".placement-news-grid");
     const move = forward => {

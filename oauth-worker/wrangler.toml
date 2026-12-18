@@ -1,6 +1,9 @@
 name = "creatiobs-cms-auth"
 main = "worker.js"
 compatibility_date = "2026-01-01"
+keep_vars = true
 
 [vars]
-CMS_ORIGIN = "https://piyustripathi.github.io"
+GITHUB_REPO = "PiyusTripathi/creatiobs"
+# Set ALLOWED_EMAILS to the comma-separated Google email allowlist.
+# Set GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GITHUB_TOKEN and SESSION_SECRET as secrets.

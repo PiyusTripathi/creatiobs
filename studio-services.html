@@ -1,118 +1,370 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore Creatiobs Studio services: advertising, branding, digital marketing, video editing, graphic design, production and website development.">
-  <meta name="robots" content="index, follow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | Creatiobs Studio</title>
+  <meta name="description" content="Explore digital marketing, brand design, film production and website services from Creatiobs Studio, Dehradun.">
   <link rel="canonical" href="https://creatiobs.com/studio-services.html">
-  <title>Studio Services &amp; Projects | Creatiobs Studio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/studio-redesign.css">
+  <script src="js/studio-site.js" defer></script>
 </head>
-<body class="studio-page studio-services-page">
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="studio-brand" href="studio.html" aria-label="Creatiobs Studio home"><span>CREATIOBS</span><b>STUDIO</b></a>
-      <a class="studio-academy-link" href="index.html">ACADEMY <span aria-hidden="true">↗</span></a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav class="main-nav" aria-label="Studio navigation">
-        <a href="studio.html#about">About</a><a class="studio-services-nav-link" href="#services" aria-current="page">Services</a><a href="studio.html#clients">Clients</a><a href="#projects">Work</a><a href="studio.html#studio-edge">Why Us</a><a href="studio.html#contact">Contact</a>
+<body class="studio-services" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="wordmark" href="studio.html#home" aria-label="Creatiobs Studio home"><span class="brand-mark" aria-hidden="true"></span>creatiobs<span class="brand-studio">Studio</span></a>
+      <nav id="studio-nav" aria-label="Studio">
+        <a href="studio.html#home">Home</a>
+        <details class="services-menu">
+          <summary>Services</summary>
+          <div class="dropdown directory">
+            <div class="directory-head">
+              <a class="directory-title" href="#services">Our Services</a>
+              <a class="button" href="#services">View All Services</a>
+            </div>
+            <div>
+              <p>Digital marketing</p>
+              <a href="#performance">Performance Marketing</a>
+              <a href="#social-media">Social Media Marketing</a>
+              <a href="#ads-campaigns">Paid Advertising</a>
+              <a href="#seo">Search Engine Optimisation</a>
+            </div>
+            <div>
+              <p>Branding & creative</p>
+              <a href="#branding">Brand Identity</a>
+              <a href="#graphic-design">Graphic Design</a>
+              <a href="#packaging">Packaging Design</a>
+              <a href="#launch">Brand Launches</a>
+            </div>
+            <div>
+              <p>Film & production</p>
+              <a href="#production">Video Production</a>
+              <a href="#video-editing">Video Editing</a>
+              <a href="#motion">Motion Graphics</a>
+              <a href="#photography">Product Photography</a>
+            </div>
+            <div>
+              <p>Website solutions</p>
+              <a href="#websites">Web Development</a>
+              <a href="#landing-pages">Landing Pages</a>
+              <a href="#ui-ux">UI/UX Design</a>
+              <a href="#ecommerce">E-commerce Websites</a>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>About</summary>
+          <div class="dropdown">
+            <a href="studio.html#about">About the studio</a>
+            <a href="studio.html#team">Our team</a>
+            <a href="studio.html#process">Our process</a>
+            <a href="studio.html#why-us">Why Creatiobs</a>
+          </div>
+        </details>
+        <details>
+          <summary>Work</summary>
+          <div class="dropdown">
+            <a href="studio-work.html">Client Work</a>
+            <a href="studio.html#projects">Project briefs</a>
+            <a href="studio.html#industries">Industries</a>
+          </div>
+        </details>
+        <a href="studio.html#contact">Contact</a>
       </nav>
-      <div class="nav-actions"><a class="btn btn-small studio-button" href="studio.html#contact">BOOK A CALL <span>→</span></a></div>
+      <div class="head-actions">
+        <button class="round search-open" type="button" aria-label="Search the studio" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.6" cy="10.6" r="6.9"/><path d="m16 16 5.5 5.5"/></svg>
+        </button>
+        <a class="button" href="studio.html#contact">Contact Us</a>
+        <button class="round menu-toggle" type="button" aria-label="Menu" aria-controls="studio-nav" aria-expanded="false"><span></span></button>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="studio-detail-hero">
-      <div class="container studio-detail-hero-inner">
-        <span class="studio-detail-kicker">CREATIOBS STUDIO <i> / </i> SERVICES &amp; WORK</span>
-        <h1>Make your next<br>move <span>matter.</span></h1>
-        <p>From the first idea to the final campaign, we bring strategy, creative and production together to help brands show up clearly and grow.</p>
-        <div class="studio-detail-hero-actions"><a class="btn studio-button" href="studio.html#contact">START A PROJECT <span>↗</span></a><a class="studio-detail-text-link" href="#services">EXPLORE SERVICES <span>↓</span></a></div>
-        <div class="studio-detail-proof"><span>01 — 08</span><span>STRATEGY</span><span>CREATIVE</span><span>CAMPAIGNS</span><span>PRODUCTION</span></div>
+  <dialog class="search" aria-labelledby="search-label">
+    <div class="row">
+      <h2 id="search-label">Search the studio</h2>
+      <button class="round close" type="button" aria-label="Close search"></button>
+    </div>
+    <input type="search" autofocus aria-label="Search for a service or section" placeholder="Try “branding” or “video”">
+    <div class="results" aria-live="polite"></div>
+  </dialog>
+
+  <main id="main">
+    <div class="wrap catalogue" id="home">
+      <div class="catalogue-intro" id="services">
+        <span class="label">Services</span>
+        <h1>Creative, production and<br>digital services</h1>
+      </div>
+      <!-- Add optional decorative images directly inside the empty .media elements. -->
+      <section class="service-group" id="digital-marketing">
+        <h2>Digital marketing</h2>
+        <div class="grid">
+          <details class="service-card" id="performance">
+            <summary>
+              <span class="media" data-slot="performance"></span>
+              <span class="caption">Performance Marketing<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We set a campaign goal, compare audiences and creative, and trace each enquiry back to the ad that brought it in.</p>
+              <ul><li>Campaign strategy</li><li>Conversion tracking</li><li>Cost per lead reports</li></ul>
+              <a class="button" href="studio.html?service=Performance%20Marketing#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="social-media">
+            <summary>
+              <span class="media" data-slot="social-media"></span>
+              <span class="caption">Social Media Marketing<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We plan a month of posts around your launches, customer questions and the stories you want to tell.</p>
+              <ul><li>Content calendar</li><li>Reels and carousels</li><li>Community management</li></ul>
+              <a class="button" href="studio.html?service=Social%20Media%20Marketing#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="ads-campaigns">
+            <summary>
+              <span class="media" data-slot="ads-campaigns"></span>
+              <span class="caption">Paid Advertising<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We write and design ads for the people most likely to buy, then test the message across search and social channels.</p>
+              <ul><li>Google and YouTube Ads</li><li>Meta and LinkedIn Ads</li><li>Remarketing</li></ul>
+              <a class="button" href="studio.html?service=Paid%20Advertising#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="seo">
+            <summary>
+              <span class="media" data-slot="seo"></span>
+              <span class="caption">Search Engine Optimisation<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We look at the questions people search for and make sure your website and local listings answer them.</p>
+              <ul><li>Local SEO</li><li>Technical site review</li><li>Search content</li></ul>
+              <a class="button" href="studio.html?service=Search%20Engine%20Optimisation#contact">Discuss a Project</a>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="service-group" id="creative">
+        <h2>Branding & creative</h2>
+        <div class="grid">
+          <details class="service-card" id="branding">
+            <summary>
+              <span class="media" data-slot="branding"></span>
+              <span class="caption">Brand Identity<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We explore what sets your brand apart, then design a visual system your team can use across print and digital.</p>
+              <ul><li>Positioning and brand voice</li><li>Logo, colour and typography</li><li>Brand guidelines</li></ul>
+              <a class="button" href="studio.html?service=Brand%20Identity#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="graphic-design">
+            <summary>
+              <span class="media" data-slot="graphic-design"></span>
+              <span class="caption">Graphic Design<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We take a campaign idea and adapt it for each place a customer will see it, from a phone screen to a shop window.</p>
+              <ul><li>Campaign artwork</li><li>Social templates</li><li>Posters and print</li></ul>
+              <a class="button" href="studio.html?service=Graphic%20Design#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="packaging">
+            <summary>
+              <span class="media" data-slot="packaging"></span>
+              <span class="caption">Packaging Design<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We design the front, back and sides of your pack so shoppers can spot the product and understand it at a glance.</p>
+              <ul><li>Labels and cartons</li><li>Product variants</li><li>Print-ready artwork</li></ul>
+              <a class="button" href="studio.html?service=Packaging%20Design#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="launch">
+            <summary>
+              <span class="media" data-slot="launch"></span>
+              <span class="caption">Brand Launches<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We plan what to show before launch, what to say on the day and how to follow up with interested customers.</p>
+              <ul><li>Launch concept</li><li>Teaser campaign</li><li>Launch assets</li></ul>
+              <a class="button" href="studio.html?service=Brand%20Launches#contact">Discuss a Project</a>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="service-group" id="film">
+        <h2>Film & production</h2>
+        <div class="grid">
+          <details class="service-card" id="production">
+            <summary>
+              <span class="media" data-slot="production"></span>
+              <span class="caption">Video Production<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We plan the story and shoot, direct the people on camera and deliver the final film in the formats you need.</p>
+              <ul><li>Scripts and shot lists</li><li>Brand and product films</li><li>Event coverage</li></ul>
+              <a class="button" href="studio.html?service=Video%20Production#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="video-editing">
+            <summary>
+              <span class="media" data-slot="video-editing"></span>
+              <span class="caption">Video Editing<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We shape raw footage into a clear story. A single shoot can become a full film, a short trailer and a series of vertical cuts.</p>
+              <ul><li>Reels and explainers</li><li>Podcast edits</li><li>Colour and sound editing</li></ul>
+              <a class="button" href="studio.html?service=Video%20Editing#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="motion">
+            <summary>
+              <span class="media" data-slot="motion"></span>
+              <span class="caption">Motion Graphics<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We bring a logo, product or interface to life with movement that follows the visual language of your brand.</p>
+              <ul><li>Logo animation</li><li>Animated titles</li><li>Product explainers</li></ul>
+              <a class="button" href="studio.html?service=Motion%20Graphics#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="photography">
+            <summary>
+              <span class="media" data-slot="photography"></span>
+              <span class="caption">Product Photography<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We plan a set of consistent photographs that show what your product looks like, how it works and how it fits into someone’s life.</p>
+              <ul><li>Shot planning</li><li>Product and lifestyle shoots</li><li>Retouching</li></ul>
+              <a class="button" href="studio.html?service=Product%20Photography#contact">Discuss a Project</a>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="service-group" id="web-solutions">
+        <h2>Website solutions</h2>
+        <div class="grid">
+          <details class="service-card" id="websites">
+            <summary>
+              <span class="media" data-slot="websites"></span>
+              <span class="caption">Web Development<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We build a responsive website around the questions your customers bring to it, with simple navigation and a clear way to get in touch.</p>
+              <ul><li>Website planning</li><li>Responsive development</li><li>Speed and SEO checks</li></ul>
+              <a class="button" href="studio.html?service=Web%20Development#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="landing-pages">
+            <summary>
+              <span class="media" data-slot="landing-pages"></span>
+              <span class="caption">Landing Pages<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We match the promise in your ad to a focused page where visitors can book a call, register or place an order.</p>
+              <ul><li>Page copy and layout</li><li>Enquiry forms</li><li>Conversion tracking</li></ul>
+              <a class="button" href="studio.html?service=Landing%20Pages#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="ui-ux">
+            <summary>
+              <span class="media" data-slot="ui-ux"></span>
+              <span class="caption">UI/UX Design<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We map the steps people take through your website or app and test the most important journeys before development starts.</p>
+              <ul><li>User flows</li><li>Wireframes and prototypes</li><li>Interface design</li></ul>
+              <a class="button" href="studio.html?service=UI%2FUX%20Design#contact">Discuss a Project</a>
+            </div>
+          </details>
+          <details class="service-card" id="ecommerce">
+            <summary>
+              <span class="media" data-slot="ecommerce"></span>
+              <span class="caption">E-commerce Websites<span class="arrow" aria-hidden="true"></span></span>
+            </summary>
+            <div class="service-info">
+              <p>We organise your catalogue and design the journey from browsing a collection to completing an order.</p>
+              <ul><li>Storefront design</li><li>Product pages</li><li>Cart and checkout flows</li></ul>
+              <a class="button" href="studio.html?service=E-commerce%20Websites#contact">Discuss a Project</a>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <section class="wrap studio-story" id="projects">
+      <div class="media" data-slot="campaign"></div>
+      <div class="panel">
+        <span class="label">Project briefs</span>
+        <h2>What does a launch look like?</h2>
+        <p>A product film can introduce a collection, carry the first round of ads and show customers how it works on your store page. See how we plan the pieces together.</p>
+        <a class="pair dark" href="studio.html#projects"><span>Explore the Briefs</span><span class="arrow" aria-hidden="true"></span></a>
       </div>
     </section>
 
-    <nav class="studio-service-index" aria-label="On this page">
-      <div class="container studio-service-index-inner">
-        <a href="#ads-campaigns">Ads &amp; campaigns</a><a href="#branding">Branding</a><a href="#digital-marketing">Digital marketing</a><a href="#video-editing">Video editing</a><a href="#performance">Performance</a><a href="#graphic-design">Graphic design</a><a href="#production">Production</a><a href="#websites">Websites</a>
+    <section class="why" id="contact">
+      <div class="media" data-slot="service-consultation"></div>
+      <div class="wrap">
+        <div class="why-copy">
+          <div class="row">
+            <span class="label">Free consultation</span>
+            <span class="stamp" aria-hidden="true"><span class="brand-mark"></span></span>
+          </div>
+          <h2>What are you<br><mark>working on?</mark></h2>
+          <div class="row">
+            <p>Share a rough brief and we’ll help you choose where to start.</p>
+            <a class="button dark" href="studio.html#contact">Talk to the Studio</a>
+          </div>
+        </div>
       </div>
-    </nav>
-
-    <section class="studio-detail-services" id="services">
-      <div class="container">
-        <div class="studio-detail-section-heading"><span>WHAT WE DO</span><h2>Eight ways to<br><em>move your brand forward.</em></h2><p>Choose one focused service or bring the right pieces together around a clear goal.</p></div>
-
-        <article class="studio-detail-service" id="ads-campaigns">
-          <div class="studio-detail-copy"><span class="studio-detail-number">01 / PAID MEDIA</span><h3>Ads &amp; campaigns</h3><p>Build campaigns around the audience, message and action that matter to your business. We plan creative and placement across the channels your customers use.</p><div class="studio-detail-platforms"><span>Google Ads</span><span>YouTube Ads</span><span>Meta Ads</span><span>LinkedIn Ads</span><span>Remarketing</span></div></div>
-          <figure class="studio-detail-visual"><img src="assets/images/studio-services/ads-campaigns.webp" alt="Advertising campaign channels and remarketing illustration" loading="lazy" width="1500" height="750"><figcaption>Paid media across the channels that fit your audience.</figcaption></figure>
-        </article>
-
-        <article class="studio-detail-service studio-detail-reverse" id="branding">
-          <div class="studio-detail-copy"><span class="studio-detail-number">02 / BRAND SYSTEMS</span><h3>Branding</h3><p>Give your business a clear point of view and a visual identity people can recognise wherever they meet you.</p><ul class="studio-detail-list studio-detail-list-two"><li>Brand strategy &amp; positioning</li><li>Brand messaging &amp; voice</li><li>Logo &amp; visual identity</li><li>Brand storytelling &amp; content</li><li>Rebranding &amp; refreshes</li><li>Brand experience &amp; consistency</li></ul></div>
-          <figure class="studio-detail-visual"><img src="assets/images/studio-services/branding.webp" alt="Brand strategy, identity, storytelling and refresh services" loading="lazy" width="1500" height="750"><figcaption>Strategy, identity and storytelling built to work together.</figcaption></figure>
-        </article>
-
-        <article class="studio-detail-service" id="digital-marketing">
-          <div class="studio-detail-copy"><span class="studio-detail-number">03 / DIGITAL GROWTH</span><h3>Digital marketing</h3><p>Make it easier for the right people to find you, understand your offer and take the next step.</p><ul class="studio-detail-list studio-detail-list-two"><li>SEO &amp; local SEO</li><li>Website design &amp; development</li><li>Social media marketing</li><li>Analytics &amp; reporting</li><li>Content marketing</li><li>Video marketing</li><li>Online reputation management</li><li>Brand strategy &amp; positioning</li><li>Paid advertising</li><li>Lead generation</li><li>Performance marketing</li></ul></div>
-          <figure class="studio-detail-visual"><img src="assets/images/studio-services/digital-marketing.webp" alt="Digital marketing services from SEO and content to paid advertising" loading="lazy" width="1500" height="750"><figcaption>Useful plans, clear reporting and consistent execution.</figcaption></figure>
-        </article>
-
-        <article class="studio-detail-service studio-detail-reverse" id="video-editing">
-          <div class="studio-detail-copy"><span class="studio-detail-number">04 / VIDEO FORMATS</span><h3>Video editing</h3><p>Retention-focused editing for creators and businesses, with 15 formats shaped around the platform, audience and story.</p><ul class="studio-detail-list studio-detail-list-two"><li>Square format for bulk content</li><li>Lead-magnet reels</li><li>Character reels</li><li>Voiceless reels in 3 seconds</li><li>VS reels</li><li>Meme &amp; visual hooks</li><li>Voiceless text edits</li><li>50/50 format</li><li>Visual explainers</li><li>Reaction format</li><li>Whiteboard format</li><li>Podcast format</li></ul></div>
-          <figure class="studio-detail-visual"><img src="assets/images/studio-services/video-editing.webp" alt="Video editing formats including reels, explainers and podcast clips" loading="lazy" width="1500" height="750"><figcaption>Short-form, explainers, podcasts and platform-ready edits.</figcaption></figure>
-        </article>
-
-        <article class="studio-detail-service" id="performance">
-          <div class="studio-detail-copy"><span class="studio-detail-number">05 / PERFORMANCE</span><h3>Performance marketing</h3><p>Connect creative and measurement so each campaign can learn and improve. The channel mix follows your offer, audience and budget.</p><div class="studio-outcomes"><strong>What campaigns can support</strong><ul class="studio-detail-list"><li>Exposure &amp; discovery</li><li>Return on investment</li><li>Conversions</li><li>Customer relationships</li><li>Retention</li></ul></div><div class="studio-budget-mix" aria-label="Illustrative channel mix from the supplied reference"><div><span>Paid advertising</span><b>40%</b></div><div><span>SEO &amp; content marketing</span><b>20%</b></div><div><span>Email &amp; retargeting</span><b>15%</b></div><div><span>Affiliate &amp; influencer marketing</span><b>15%</b></div><div><span>Analytics &amp; optimization</span><b>10%</b></div><small>Illustrative mix from the reference; actual allocations depend on each campaign.</small></div></div>
-          <figure class="studio-detail-visual"><img src="assets/images/studio-services/performance-marketing.webp" alt="Performance marketing outcomes and example channel mix" loading="lazy" width="1500" height="750"><figcaption>Channel allocations are planned for each campaign; the reference mix is illustrative.</figcaption></figure>
-        </article>
-
-        <article class="studio-detail-service studio-detail-reverse" id="graphic-design">
-          <div class="studio-detail-copy"><span class="studio-detail-number">06 / VISUAL DESIGN</span><h3>Graphic design</h3><p>Create useful, consistent visuals for the places your customers see your brand.</p><ul class="studio-detail-list"><li>Brand identity &amp; promotional materials</li><li>Social media and campaign creative</li><li>Web and landing page design</li><li>Packaging design</li><li>Motion graphics</li></ul></div>
-          <figure class="studio-detail-visual"><img src="assets/images/studio-services/graphic-design.webp" alt="Graphic design examples across branding, web and packaging" loading="lazy" width="1500" height="750"><figcaption>Design systems for screens, campaigns and packaging.</figcaption></figure>
-        </article>
-
-        <article class="studio-detail-service" id="production">
-          <div class="studio-detail-copy"><span class="studio-detail-number">07 / CONTENT PRODUCTION</span><h3>Production services</h3><p>Plan and create original content that gives your brand something worth sharing.</p><ul class="studio-detail-list"><li>Product photography &amp; shoots</li><li>Event coverage</li><li>Podcast production</li><li>Video shoots</li><li>Editing &amp; post-production</li></ul></div>
-          <figure class="studio-detail-visual"><img src="assets/images/studio-services/production.webp" alt="Product shoot, event coverage, podcast and video production examples" loading="lazy" width="1500" height="750"><figcaption>From the first frame through final post-production.</figcaption></figure>
-        </article>
-
-        <article class="studio-detail-service studio-detail-reverse" id="websites">
-          <div class="studio-detail-copy"><span class="studio-detail-number">08 / DIGITAL EXPERIENCES</span><h3>Website development</h3><p>Give your brand a fast, responsive website that makes it simple for people to understand your offer and get in touch.</p><ul class="studio-detail-list"><li>Custom website design</li><li>Landing page creation</li><li>Responsive development</li><li>SEO foundations</li><li>Speed &amp; performance</li></ul></div>
-          <figure class="studio-detail-visual"><img src="assets/images/studio-services/website-development.webp" alt="Custom website, landing page and responsive development services" loading="lazy" width="1500" height="750"><figcaption>Thoughtful design, responsive layouts and performance basics.</figcaption></figure>
-        </article>
-      </div>
-    </section>
-
-    <section class="studio-detail-projects" id="projects">
-      <div class="container">
-        <div class="studio-detail-section-heading"><span>SELECTED PROJECTS</span><h2>Good work.<br><em>Real collaborators.</em></h2><p>The project references show Social Tusk working across brand campaigns, creator edits and ad concepts. The examples below preserve the names and work shown in the material you shared.</p></div>
-        <article class="studio-project-feature">
-          <figure class="studio-detail-visual"><img src="assets/images/studio-services/digital-marketing-projects.webp" alt="Digital marketing project examples for Just Sold Infra, Kamini Sarees and Bakri Chhap" loading="lazy" width="1500" height="750"></figure>
-          <div><span class="studio-detail-number">PROJECT 01 / DIGITAL MARKETING</span><h3>Brand campaigns</h3><p>The supplied examples show Social Tusk working with Just Sold Infra, Kamini Sarees and Bakri Chhap.</p><ul class="studio-project-tags"><li>SEO</li><li>Social media</li><li>Paid ads</li><li>Content</li></ul></div>
-        </article>
-        <article class="studio-project-feature studio-project-reverse">
-          <figure class="studio-detail-visual"><img src="assets/images/studio-services/video-projects.webp" alt="Video editing projects featuring podcast and creator channels" loading="lazy" width="1500" height="750"></figure>
-          <div><span class="studio-detail-number">PROJECT 02 / VIDEO EDITING</span><h3>Creators &amp; podcasts</h3><p>Video work featuring Karmic Kritya Hindi Podcast, Ayush Panchmiya, AdornTalks Hindi Podcast, Anant Agarwal and Neha Kumra.</p><ul class="studio-project-tags"><li>Podcast edits</li><li>Short-form</li><li>Creator content</li></ul></div>
-        </article>
-        <article class="studio-project-feature">
-          <figure class="studio-detail-visual"><img src="assets/images/studio-services/campaign-projects.webp" alt="Short-form campaign edits with hooks and calls to action" loading="lazy" width="1500" height="750"></figure>
-          <div><span class="studio-detail-number">PROJECT 03 / ADS &amp; CAMPAIGNS</span><h3>Short-form campaign creative</h3><p>Social video concepts built around strong openings, clear stories and a direct next step.</p><ul class="studio-project-tags"><li>Hooks</li><li>Story-led edits</li><li>Calls to action</li></ul></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="studio-detail-cta">
-      <div class="container studio-detail-cta-inner"><div><span class="studio-detail-kicker">HAVE A PROJECT IN MIND?</span><h2>Let’s make<br><span>something matter.</span></h2></div><a class="btn studio-button" href="studio.html#contact">TALK TO THE STUDIO <span>↗</span></a></div>
     </section>
   </main>
 
-  <footer class="site-footer studio-footer"><div class="container studio-footer-inner"><a class="studio-brand" href="studio.html"><span>CREATIOBS</span><b>STUDIO</b></a><p>Creative production and digital growth from Dehradun, Uttarakhand.</p><a href="index.html">Explore Creatiobs Creative Academy <span>↗</span></a><span class="studio-footer-copy">© <span id="year"></span> Creatiobs Studio</span></div></footer>
-  <script src="js/script.js"></script>
-  <a class="floating-book-call" href="studio.html#contact" aria-label="Book a call with Creatiobs Studio">BOOK A CALL <span aria-hidden="true">↗</span></a>
+  <footer class="site-foot frame">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="wordmark" href="studio.html#home" aria-label="Creatiobs Studio home"><span class="brand-mark" aria-hidden="true"></span>creatiobs<span class="brand-studio">Studio</span></a>
+          <p>Dehradun, Uttarakhand<br>India</p>
+          <a href="mailto:hello@cretiobsstudio.com">hello@cretiobsstudio.com</a>
+          <a class="pair" href="studio.html#contact"><span>Contact Us</span><span class="arrow" aria-hidden="true"></span></a>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <a href="#digital-marketing">Digital Marketing</a>
+          <a href="#branding">Brand Identity</a>
+          <a href="#production">Video Production</a>
+          <a href="#websites">Web Development</a>
+          <a href="#services">All Services</a>
+        </div>
+        <div>
+          <h3>Studio</h3>
+          <a href="studio.html#about">About Us</a>
+          <a href="studio.html#team">The Team</a>
+          <a href="studio.html#process">Our Process</a>
+          <a href="studio.html#industries">Industries</a>
+          <a href="studio-work.html">Client Work</a>
+        </div>
+        <div>
+          <h3>Quick links</h3>
+          <a href="index.html">Creatiobs Academy</a>
+          <a href="studio.html#projects">Project Briefs</a>
+          <a href="mailto:hello@cretiobsstudio.com">Email Us</a>
+          <a href="https://wa.me/918979936548?text=Hi%20Creatiobs%20Studio%2C%20I%E2%80%99d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+      <div class="row foot-base">
+        <small>© <span data-year>2026</span> Creatiobs Studio. All rights reserved.</small>
+        <a href="#top">Back to top <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
